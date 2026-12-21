@@ -183,6 +183,9 @@ hpux*)
 	# AC_SEARCH_LIBS() accounts for that.
 	#
 	AC_SEARCH_LIBS([putmsg], [str])
+
+	# On HP-UX struct ifreq is in net/if.h
+	AC_CHECK_HEADERS(net/if.h)
 	;;
 esac
 
